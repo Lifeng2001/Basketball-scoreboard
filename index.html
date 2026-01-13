@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>basketball scoreboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="scoreboard">
+        <div class="team">
+            <h1 id="team-name">Team 1 VS Team2</h1>
+        </div>
+        <div class="displayboard">
+            <div class="score">
+                <h2 class="team-score" id="team1-score">83</h2>
+            </div>
+
+            <div class="period">
+                <p class="period-text">Period</p>
+                <p id="period-number">4</p>
+                <p class="time-text">Timer</p>
+                <p id="time-number">01:00</p>
+            </div>
+            <div class="score">
+                <h2 class="team-score" id="team2-score">93</h2>
+            </div>
+        </div>
+        <div class="controls">
+            <div class="left-buttons">
+                <button type="button" onclick="addteam1(1)">+1</button>
+                <button type="button" onclick="addteam1(2)">+2</button>
+                <button type="button" onclick="addteam1(3)">+3</button>
+            </div>
+            <div class="right-buttons">
+                <button type="button" onclick="addteam2(1)">+1</button>
+                <button type="button" onclick="addteam2(2)">+2</button>
+                <button type="button" onclick="addteam2(3)">+3</button>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>

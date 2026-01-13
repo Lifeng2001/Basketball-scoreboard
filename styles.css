@@ -1,0 +1,70 @@
+@font-face {
+    font-family: 'CursedTimer';  /* 给字体起个名字，随便起 */
+    src: url('fonts/CursedTimerULiL.ttf') format('truetype'); /* 这里的路径要对应你的文件名 */
+    /* 如果是 .woff2 文件，format 就是 'woff2' */
+}
+body {
+    background-color: lightgrey;
+}
+
+.scoreboard {
+    background-color: black;
+    font-family: 'CursedTimer';
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+    width: 30%;
+}
+.team {
+    color: white;  
+    text-align: center;
+    text-transform: uppercase;
+}
+.team-score {
+   color: red;
+   font-size: 50px;
+}
+.period-text {
+    color: darkgray;
+    text-align: center;
+}
+#period-number {
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    margin: 0;
+}
+.time-text {
+    color: darkgray;
+    text-align: center;
+}
+#time-number {
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    margin: 0;
+}
+
+.displayboard {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0;
+}
+.score {
+    transform: translateY(-40px);
+    margin:0;
+}
+.period {
+    text-align: center;
+    margin: 0 20px;
+    transform: translateY(-20px);
+}
+.controls {
+    font-size: 20px;
+    display: flex;
+    gap: 15px; 
+    flex-wrap: nowrap; /* 关键修改：wrap 改为 nowrap，强制不换行 */
+    justify-content: center;
+    
+}
